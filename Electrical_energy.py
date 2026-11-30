@@ -12,7 +12,7 @@ from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Font, PatternFill
 from openpyxl.utils import get_column_letter
 
-st.set_page_config(page_title="NEXUS | Electrical Energy Monitoring", page_icon="⚡", layout="wide")
+st.set_page_config(page_title="ASAHI KOSEI (M) SDN BHD | Electrical Energy Monitoring", page_icon="⚡", layout="wide")
 
 # --------------------------- CONFIG & THEME ---------------------------
 st.markdown("""
