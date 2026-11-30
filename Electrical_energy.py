@@ -27,7 +27,7 @@ small, .stCaption {color:#9bb4c9 !important;}
 </style>
 """, unsafe_allow_html=True)
 
-st.title("⚡ NEXUS")
+st.title("⚡ ASAHI KOSEI (M) SDN BHD")
 st.caption("ELECTRICAL ENERGY MONITORING SYSTEM  |  MULTI-METER HISTORICAL DASHBOARD")
 
 REQUIRED_COLUMNS = [
