@@ -12,7 +12,8 @@ from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Font, PatternFill
 from openpyxl.utils import get_column_letter
 
-st.set_page_config(page_title="ASAHI KOSEI (M) SDN BHD | Electrical Energy Monitoring", page_icon="⚡", layout="wide")
+st.set_page_config(page_title="ASAHI KOSEI", layout="wide")
+st.set_page_config(page_title="NEXUS | Electrical Energy Monitoring", page_icon="⚡", layout="wide")
 
 # --------------------------- CONFIG & THEME ---------------------------
 st.markdown("""
@@ -27,7 +28,7 @@ small, .stCaption {color:#9bb4c9 !important;}
 </style>
 """, unsafe_allow_html=True)
 
-st.title("⚡ ASAHI KOSEI (M) SDN BHD")
+st.title("⚡ NEXUS")
 st.caption("ELECTRICAL ENERGY MONITORING SYSTEM  |  MULTI-METER HISTORICAL DASHBOARD")
 
 REQUIRED_COLUMNS = [
