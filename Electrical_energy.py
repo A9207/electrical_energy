@@ -414,3 +414,4 @@ with st.expander("📋 View data records"):
                        mime="text/csv")
 
 st.caption("NEXUS V2 starter | Data stored in GitHub repository. Pastikan akses repository dan data operasi diluluskan oleh organisasi.")
+
